@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T09:06:00.000Z",
+  "title": "Design System: Abdul Hamid — IT QA Dossier (Coptic Exposed Binding)",
+  "seededFrom": {
+    "world": "craft-making-coptic-exposed-binding",
+    "seed": "3049c645887531b1",
+    "comp": ".impeccable/mocks/coptic-comp-2.png",
+    "winner": "challenger-coptic"
+  },
+  "extensions": {
+    "colorMeta": {
+      "walnut-clasp": {
+        "role": "primary",
+        "displayName": "Walnut Clasp",
+        "canonical": "oklch(48% 0.065 62)",
+        "tonalRamp": [
+          "oklch(18% 0.025 62)",
+          "oklch(28% 0.042 62)",
+          "oklch(38% 0.056 62)",
+          "oklch(48% 0.065 62)",
+          "oklch(60% 0.058 62)",
+          "oklch(72% 0.044 62)",
+          "oklch(84% 0.026 62)",
+          "oklch(94% 0.011 62)"
+        ]
+      },
+      "walnut-deep": {
+        "role": "primary",
+        "displayName": "Deep Walnut",
+        "canonical": "oklch(35% 0.036 60)",
+        "tonalRamp": [
+          "oklch(16% 0.018 60)",
+          "oklch(25% 0.028 60)",
+          "oklch(35% 0.036 60)",
+          "oklch(46% 0.042 60)",
+          "oklch(58% 0.038 60)",
+          "oklch(70% 0.030 60)",
+          "oklch(83% 0.018 60)",
+          "oklch(94% 0.008 60)"
+        ]
+      },
+      "oak-spine": {
+        "role": "secondary",
+        "displayName": "Exposed Oak Spine",
+        "canonical": "oklch(67% 0.072 72)",
+        "tonalRamp": [
+          "oklch(20% 0.024 72)",
+          "oklch(31% 0.040 72)",
+          "oklch(43% 0.056 72)",
+          "oklch(55% 0.068 72)",
+          "oklch(67% 0.072 72)",
+          "oklch(78% 0.054 72)",
+          "oklch(88% 0.030 72)",
+          "oklch(95% 0.012 72)"
+        ]
+      },
+      "oak-tint": {
+        "role": "secondary",
+        "displayName": "Light Oak Tint",
+        "canonical": "oklch(83% 0.042 78)",
+        "tonalRamp": [
+          "oklch(22% 0.016 78)",
+          "oklch(34% 0.025 78)",
+          "oklch(46% 0.034 78)",
+          "oklch(58% 0.040 78)",
+          "oklch(70% 0.044 78)",
+          "oklch(83% 0.042 78)",
+          "oklch(90% 0.024 78)",
+          "oklch(96% 0.010 78)"
+        ]
+      },
+      "verdict-pass": {
+        "role": "tertiary",
+        "displayName": "Archival Verdict Pass",
+        "canonical": "oklch(48% 0.088 166)",
+        "tonalRamp": [
+          "oklch(18% 0.036 166)",
+          "oklch(28% 0.056 166)",
+          "oklch(38% 0.074 166)",
+          "oklch(48% 0.088 166)",
+          "oklch(60% 0.078 166)",
+          "oklch(73% 0.056 166)",
+          "oklch(86% 0.032 166)",
+          "oklch(95% 0.012 166)"
+        ]
+      },
+      "verdict-sim": {
+        "role": "tertiary",
+        "displayName": "Simulation Ochre",
+        "canonical": "oklch(52% 0.118 65)",
+        "tonalRamp": [
+          "oklch(20% 0.042 65)",
+          "oklch(30% 0.068 65)",
+          "oklch(41% 0.096 65)",
+          "oklch(52% 0.118 65)",
+          "oklch(64% 0.102 65)",
+          "oklch(76% 0.072 65)",
+          "oklch(87% 0.040 65)",
+          "oklch(95% 0.014 65)"
+        ]
+      },
+      "rag-paper": {
+        "role": "neutral",
+        "displayName": "Archival Rag Paper",
+        "canonical": "oklch(94% 0.014 82)",
+        "tonalRamp": [
+          "oklch(20% 0.010 82)",
+          "oklch(32% 0.012 82)",
+          "oklch(45% 0.014 82)",
+          "oklch(58% 0.015 82)",
+          "oklch(71% 0.015 82)",
+          "oklch(83% 0.014 82)",
+          "oklch(94% 0.014 82)",
+          "oklch(97% 0.008 82)"
+        ]
+      },
+      "folio-sheet": {
+        "role": "neutral",
+        "displayName": "Folio Sheet",
+        "canonical": "oklch(93% 0.014 81)",
+        "tonalRamp": [
+          "oklch(20% 0.010 81)",
+          "oklch(32% 0.012 81)",
+          "oklch(45% 0.014 81)",
+          "oklch(58% 0.015 81)",
+          "oklch(70% 0.015 81)",
+          "oklch(82% 0.014 81)",
+          "oklch(93% 0.014 81)",
+          "oklch(97% 0.008 81)"
+        ]
+      },
+      "rag-mat": {
+        "role": "neutral",
+        "displayName": "Warm Rag Mat",
+        "canonical": "oklch(91% 0.018 82)",
+        "tonalRamp": [
+          "oklch(20% 0.010 82)",
+          "oklch(32% 0.013 82)",
+          "oklch(45% 0.016 82)",
+          "oklch(58% 0.018 82)",
+          "oklch(70% 0.018 82)",
+          "oklch(81% 0.018 82)",
+          "oklch(91% 0.018 82)",
+          "oklch(96% 0.009 82)"
+        ]
+      },
+      "rag-linen": {
+        "role": "neutral",
+        "displayName": "Warm Linen",
+        "canonical": "oklch(90% 0.015 80)",
+        "tonalRamp": [
+          "oklch(19% 0.010 80)",
+          "oklch(31% 0.012 80)",
+          "oklch(44% 0.014 80)",
+          "oklch(57% 0.015 80)",
+          "oklch(69% 0.016 80)",
+          "oklch(80% 0.016 80)",
+          "oklch(90% 0.015 80)",
+          "oklch(96% 0.008 80)"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Espresso Ink",
+        "canonical": "oklch(32% 0.024 68)",
+        "tonalRamp": [
+          "oklch(16% 0.014 68)",
+          "oklch(24% 0.020 68)",
+          "oklch(32% 0.024 68)",
+          "oklch(44% 0.024 68)",
+          "oklch(57% 0.022 68)",
+          "oklch(70% 0.018 68)",
+          "oklch(83% 0.014 68)",
+          "oklch(94% 0.008 68)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Umber Ink",
+        "canonical": "oklch(46% 0.024 72)",
+        "tonalRamp": [
+          "oklch(18% 0.014 72)",
+          "oklch(28% 0.019 72)",
+          "oklch(37% 0.022 72)",
+          "oklch(46% 0.024 72)",
+          "oklch(59% 0.022 72)",
+          "oklch(72% 0.018 72)",
+          "oklch(84% 0.013 72)",
+          "oklch(94% 0.007 72)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Primary Blind Hairline",
+        "canonical": "oklch(76% 0.024 80)",
+        "tonalRamp": [
+          "oklch(20% 0.012 80)",
+          "oklch(32% 0.016 80)",
+          "oklch(45% 0.020 80)",
+          "oklch(58% 0.023 80)",
+          "oklch(68% 0.024 80)",
+          "oklch(76% 0.024 80)",
+          "oklch(86% 0.018 80)",
+          "oklch(95% 0.009 80)"
+        ]
+      },
+      "hairline-soft": {
+        "role": "neutral",
+        "displayName": "Soft Inner Hairline",
+        "canonical": "oklch(82% 0.020 80)",
+        "tonalRamp": [
+          "oklch(20% 0.010 80)",
+          "oklch(32% 0.014 80)",
+          "oklch(45% 0.017 80)",
+          "oklch(58% 0.019 80)",
+          "oklch(71% 0.020 80)",
+          "oklch(82% 0.020 80)",
+          "oklch(90% 0.014 80)",
+          "oklch(96% 0.007 80)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (IM Fell French Canon)",
+        "purpose": "Monumental hero statement (36px mobile / 48px sm / 5.208cqw desktop) and hero verified proof figures (2.05cqw desktop).",
+        "fontFiles": [
+          "/fonts/im-fell-french-canon-400-latin.woff2"
+        ]
+      },
+      "headline": {
+        "displayName": "Headline (IM Fell French Canon)",
+        "purpose": "Primary folio section headings across Interactive QA Workbench, Case Study Register, Skill Matrix, and Footer Ledger.",
+        "fontFiles": [
+          "/fonts/im-fell-french-canon-400-latin.woff2"
+        ]
+      },
+      "title": {
+        "displayName": "Title (IM Fell French Canon)",
+        "purpose": "Case study card headings, skill matrix column headers, and case study detail subheadings.",
+        "fontFiles": [
+          "/fonts/im-fell-french-canon-400-latin.woff2"
+        ]
+      },
+      "body": {
+        "displayName": "Body (Source Serif 4)",
+        "purpose": "Editorial summaries, technical explanations, RBAC audit notes, and case study prose capped around 65ch.",
+        "fontFiles": [
+          "/fonts/source-serif-4-latin.woff2",
+          "/fonts/source-serif-4-latin-ext.woff2"
+        ]
+      },
+      "label": {
+        "displayName": "Label & Telemetry (JetBrains Mono)",
+        "purpose": "Stitched buttons, tab controls, verification badges, endpoint contracts, and tabular numeric proof telemetry.",
+        "fontFiles": [
+          "/fonts/jetbrains-mono-latin.woff2",
+          "/fonts/jetbrains-mono-latin-ext.woff2"
+        ]
+      }
+    },
+    "shadows": [
+      {
+        "name": "spine-trough-recess",
+        "value": "inset 8px 0 12px -8px rgba(62, 51, 40, 0.22), inset -8px 0 12px -8px rgba(62, 51, 40, 0.22)",
+        "purpose": "Recessed vertical gutter framing the desktop left navigation rail between outer and inner oak spines."
+      },
+      {
+        "name": "portrait-mat-inset",
+        "value": "inset 0 1px 3px rgba(62, 51, 40, 0.08)",
+        "purpose": "Subtle inner bevel seating the background-removed candidate portrait onto its warm rag mat."
+      },
+      {
+        "name": "active-rail-double-rule",
+        "value": "inset 0 0 0 3px #ece6da, inset 0 0 0 4px #cbc1b3",
+        "purpose": "Archival double-bordered blind-tooled frame on the active case study link in the desktop rail."
+      },
+      {
+        "name": "stitched-slip-rest",
+        "value": "0 3px 8px rgba(62, 51, 40, 0.14), 0 1px 2px rgba(62, 51, 40, 0.08)",
+        "purpose": "Grounded paper elevation for the stitched availability note card at the foot of the navigation rail."
+      },
+      {
+        "name": "rag-cta-rest",
+        "value": "0 2px 6px rgba(62, 51, 40, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.55)",
+        "purpose": "Resting tactile lift on the stitched rag-paper secondary hero CTA."
+      },
+      {
+        "name": "rag-cta-hover",
+        "value": "0 4px 10px rgba(62, 51, 40, 0.16)",
+        "purpose": "Hover lift on the stitched rag-paper secondary hero CTA."
+      },
+      {
+        "name": "walnut-plate-rest",
+        "value": "0 3px 8px rgba(42, 29, 18, 0.28), 0 1px 2px rgba(42, 29, 18, 0.18)",
+        "purpose": "Resting dark timber shadow for the walnut CV CTA plate and portrait contact nameplate."
+      },
+      {
+        "name": "walnut-plate-hover",
+        "value": "0 5px 12px rgba(42, 29, 18, 0.32)",
+        "purpose": "Hover elevation on the walnut CV CTA plate."
+      },
+      {
+        "name": "command-palette-dialog",
+        "value": "0 24px 48px rgba(62, 51, 40, 0.28)",
+        "purpose": "Modal overlay shadow for the Cmd/Ctrl + K Quick Folio Navigator above rgba(62, 51, 40, 0.55) blurred backdrop."
+      }
+    ],
+    "motion": [
+      {
+        "name": "COPTIC_EASE",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Exponential ease-out curve mirroring a sewn Coptic signature opening flat; shared by FlatReveal, SlidingMetric, CommandPalette, and hero CTA CSS."
+      },
+      {
+        "name": "TACTILE_SPRING",
+        "value": "spring(stiffness: 420, damping: 32, mass: 0.85)",
+        "purpose": "Damped tactile spring for StitchedButton hover/tap and CopyButton icon swaps."
+      },
+      {
+        "name": "LATCH_SPRING",
+        "value": "spring(stiffness: 460, damping: 36, mass: 0.8)",
+        "purpose": "Tight sliding clasp spring for HighlightTabs shared layoutId active indicators."
+      },
+      {
+        "name": "FLAT_OPEN_TRANSITION",
+        "value": "320ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Collapsible panel expansion and folio reveal settle timing in FlatReveal."
+      },
+      {
+        "name": "REDUCED_TRANSITION",
+        "value": "10ms linear",
+        "purpose": "Near-instant transition fallback under prefers-reduced-motion paired with MotionConfig reducedMotion='user' and disabled hover transforms."
+      },
+      {
+        "name": "cta-css-transition",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hero walnut and rag-paper CTA transform/filter/color hover transitions, disabled via @media (prefers-reduced-motion: reduce)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Horizontal CTA row, 48px mobile-tablet display scale, and 3-4 column metric sub-grids."
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "3-column blind-tooled QA Skill Matrix with vertical hairline dividers."
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Activates proportional 1344/756 Coptic hero spread with vertical oak spines, 2-column case study grid, and 12-column workbench/footer layouts."
+      },
+      {
+        "name": "comp-desktop",
+        "value": "1344px",
+        "purpose": "Native 16:9 (1344x756) approved comp reference frame governing all --r-* percentage geometry tokens."
+      }
+    ],
+    "plates": [
+      {
+        "id": "rag-paper-texture",
+        "runtimePath": "/plates/rag-paper-texture.png",
+        "provenancePath": "assets/plates/rag-paper-texture.png",
+        "cropPath": ".impeccable/build/crops/rag-paper-texture.png",
+        "compSource": ".impeccable/mocks/coptic-comp-2.png",
+        "dimensions": "270x280",
+        "assetHash": "260602845cc85991e9940e719bcedf6542f83ee67e3eba4c0694117c8bfbf835",
+        "role": "Seamless repeating archival rag paper grain tile across document body and hero canvas."
+      },
+      {
+        "id": "left-edge-oak-spine",
+        "runtimePath": "/plates/left-edge-oak-spine.png",
+        "provenancePath": "assets/plates/left-edge-oak-spine.png",
+        "cropPath": ".impeccable/build/crops/left-edge-oak-spine.png",
+        "compSource": ".impeccable/mocks/coptic-comp-2.png",
+        "dimensions": "120x2268",
+        "assetHash": "e61290b9ab1f6a7b28a58c6f25c43e7024e3a5f2e5118ced841de22ec85cb252",
+        "role": "Far-left vertical exposed oak spine edge with white-linen chain-stitch binding (0% to 2.98%)."
+      },
+      {
+        "id": "inner-oak-spine",
+        "runtimePath": "/plates/inner-oak-spine.png",
+        "provenancePath": "assets/plates/inner-oak-spine.png",
+        "cropPath": ".impeccable/build/crops/inner-oak-spine.png",
+        "compSource": ".impeccable/mocks/coptic-comp-2.png",
+        "dimensions": "207x2268",
+        "assetHash": "213fc67481d173f2a0b9d6966ed4df5a9d9e5879f3c5665ea39ec4e05f163ea2",
+        "role": "Full-height vertical oak board separating left navigation rail from main folio (18.23% to 23.36%)."
+      },
+      {
+        "id": "portrait-cutout",
+        "runtimePath": "/plates/portrait-cutout.png",
+        "provenancePath": "assets/plates/portrait-cutout.png",
+        "cropPath": ".impeccable/build/crops/portrait-cutout.png",
+        "compSource": ".impeccable/reference/abdul-hamid-portrait-raw.png",
+        "dimensions": "818x930",
+        "assetHash": "e5d57b19e361f84fbfbfd159d3c4622b0b74a23925ec1d34bfdece1561d9411c",
+        "role": "Background-removed studio cutout portrait of Abdul Hamid seated on warm rag mat."
+      },
+      {
+        "id": "walnut-contact-plate",
+        "runtimePath": "/plates/walnut-contact-plate.png",
+        "provenancePath": "assets/plates/walnut-contact-plate.png",
+        "cropPath": ".impeccable/build/crops/walnut-contact-plate.png",
+        "compSource": ".impeccable/mocks/coptic-comp-2.png",
+        "dimensions": "1344x244",
+        "assetHash": "eab061cf062db5b8432f9baaddd35ef60c9a65da7c838ede1af404c3e1f0e959",
+        "role": "Dark walnut woodgrain nameplate anchoring candidate identity and direct contact actions."
+      },
+      {
+        "id": "brand-mark",
+        "runtimePath": "/plates/brand-mark.png",
+        "provenancePath": "assets/plates/brand-mark.png",
+        "cropPath": ".impeccable/build/crops/brand-mark.png",
+        "compSource": ".impeccable/mocks/coptic-comp-2.png",
+        "dimensions": "200x192",
+        "assetHash": "c0494949b8b007326c2ed1da378385593b87d61ba36e6c752fcf8029beb9b41e",
+        "role": "Eight-point geometric rosette emblem crowning the left navigation rail and case study headers."
+      },
+      {
+        "id": "cta-download-cv",
+        "runtimePath": "/plates/cta-download-cv.png",
+        "provenancePath": "assets/plates/cta-download-cv.png",
+        "cropPath": ".impeccable/build/crops/cta-download-cv.png",
+        "compSource": ".impeccable/mocks/coptic-comp-2.png",
+        "dimensions": "744x184",
+        "assetHash": "f7382f7e7d2080a9dfba96ec847a3d4eb7035edb9385eb8d100192ff875f0014",
+        "role": "Stitched dark walnut hardware plate backing the primary DOWNLOAD CV PDF hero CTA."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Walnut Stitched Button",
+      "kind": "button",
+      "refersTo": "button-walnut",
+      "description": "Primary deep-walnut stitched CTA used for CV PDF download and lead case study inspection.",
+      "html": "<button type=\"button\" class=\"ds-btn-walnut\"><span class=\"ds-stitch-seam\" aria-hidden=\"true\"></span><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" y1=\"15\" x2=\"12\" y2=\"3\"/></svg><span>Download CV PDF</span></button>",
+      "css": ".ds-btn-walnut { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px 0 20px; border: 1px solid var(--color-ink-primary, #3e3328); border-radius: 2px; background: var(--color-walnut-deep, #4b392b); color: var(--color-rag-paper, #f1ece2); font-family: var(--font-mono, monospace); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; box-shadow: 0 1px 0 rgba(62, 51, 40, 0.25); cursor: pointer; transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), background-color 180ms ease; } .ds-btn-walnut .ds-stitch-seam { position: absolute; left: 6px; top: 6px; bottom: 6px; border-left: 1px dashed rgba(220, 201, 172, 0.6); pointer-events: none; } .ds-btn-walnut .ds-icon { width: 14px; height: 14px; } .ds-btn-walnut:hover { background: var(--color-ink-primary, #3e3328); transform: translateY(-1px); } .ds-btn-walnut:active { transform: translateY(1px) scale(0.985); } .ds-btn-walnut:focus-visible { outline: 2px solid var(--color-walnut-clasp, #7a5a3e); outline-offset: 2px; }"
+    },
+    {
+      "name": "Rag Paper Stitched Button",
+      "kind": "button",
+      "refersTo": "button-paper",
+      "description": "Secondary stitched rag-paper CTA for workbench navigation, dossier links, and clipboard copy actions.",
+      "html": "<button type=\"button\" class=\"ds-btn-paper\"><span class=\"ds-stitch-seam\" aria-hidden=\"true\"></span><span>Inspect Dossier</span><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-paper { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px 0 20px; border: 1px solid var(--color-hairline, #bdb2a0); border-radius: 2px; background: var(--color-rag-paper, #f1ece2); color: var(--color-ink-primary, #3e3328); font-family: var(--font-mono, monospace); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), background-color 180ms ease, border-color 180ms ease; } .ds-btn-paper .ds-stitch-seam { position: absolute; left: 6px; top: 6px; bottom: 6px; border-left: 1px dashed rgba(122, 90, 62, 0.55); pointer-events: none; } .ds-btn-paper .ds-icon { width: 14px; height: 14px; } .ds-btn-paper:hover { background: var(--color-rag-linen, #e7e1d6); border-color: var(--color-walnut-clasp, #7a5a3e); transform: translateY(-1px); } .ds-btn-paper:active { transform: translateY(1px) scale(0.985); } .ds-btn-paper:focus-visible { outline: 2px solid var(--color-walnut-clasp, #7a5a3e); outline-offset: 2px; }"
+    },
+    {
+      "name": "Oak Secondary Button",
+      "kind": "button",
+      "refersTo": "button-oak",
+      "description": "Warm oak-tinted stitched control for secondary interactive triggers and highlights.",
+      "html": "<button type=\"button\" class=\"ds-btn-oak\"><span class=\"ds-stitch-seam\" aria-hidden=\"true\"></span><span>Inspect k6 Logs</span></button>",
+      "css": ".ds-btn-oak { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px 0 20px; border: 1px solid var(--color-oak-spine, #b8936a); border-radius: 2px; background: #dcc9ac; color: var(--color-ink-primary, #3e3328); font-family: var(--font-mono, monospace); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), background-color 180ms ease; } .ds-btn-oak .ds-stitch-seam { position: absolute; left: 6px; top: 6px; bottom: 6px; border-left: 1px dashed rgba(75, 57, 43, 0.45); pointer-events: none; } .ds-btn-oak:hover { background: #cfaf86; transform: translateY(-1px); } .ds-btn-oak:active { transform: translateY(1px) scale(0.985); } .ds-btn-oak:focus-visible { outline: 2px solid var(--color-walnut-clasp, #7a5a3e); outline-offset: 2px; }"
+    },
+    {
+      "name": "Folio Highlight Tabs",
+      "kind": "nav",
+      "refersTo": "tab-folio-active",
+      "description": "Spring-latched tablist governing the four Interactive QA Workbench apparatuses.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"QA Verification Workbenches\"><button type=\"button\" role=\"tab\" aria-selected=\"true\" class=\"ds-tab ds-tab-active\"><span>SEPSES Pipeline</span><span class=\"ds-tab-badge\">4 Stages</span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-tab\"><span>k6 Load &amp; RTO</span><span class=\"ds-tab-badge\">14.8k/s</span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-tab\"><span>SIAKAD RBAC</span><span class=\"ds-tab-badge\">5 Roles</span></button></div>",
+      "css": ".ds-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--color-hairline, #bdb2a0); border-radius: 2px; background: var(--color-rag-linen, #e7e1d6); } .ds-tab { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border: 1px solid transparent; border-radius: 2px; background: transparent; color: var(--color-ink-muted, #635749); font-family: var(--font-mono, monospace); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; transition: color 160ms ease, background-color 160ms ease; } .ds-tab:hover { color: var(--color-ink-primary, #3e3328); } .ds-tab:focus-visible { outline: 2px solid var(--color-walnut-clasp, #7a5a3e); outline-offset: 2px; } .ds-tab-active { background: var(--color-walnut-deep, #4b392b); border-color: var(--color-ink-primary, #3e3328); color: var(--color-rag-paper, #f1ece2); box-shadow: 0 1px 2px rgba(62, 51, 40, 0.18); } .ds-tab-badge { padding: 2px 6px; border-radius: 2px; font-size: 10px; line-height: 1; font-variant-numeric: tabular-nums; background: rgba(207, 198, 184, 0.6); color: var(--color-ink-primary, #3e3328); } .ds-tab-active .ds-tab-badge { background: rgba(241, 236, 226, 0.18); color: var(--color-rag-paper, #f1ece2); }"
+    },
+    {
+      "name": "Case Study Folio Card",
+      "kind": "card",
+      "refersTo": "card-folio",
+      "description": "Flat blind-tooled case study register card pairing honest scope labels with tabular QA metrics.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-meta\"><span class=\"ds-card-index\">01</span><span class=\"ds-card-cat\">QA Automation · 2025–2026</span><span class=\"ds-badge-pass\">Verified Production</span></div><h3 class=\"ds-card-title\">SEPSES Validation &amp; KG Pipeline</h3><p class=\"ds-card-copy\">Modular RDF/SHACL validation suite achieving 100% conformance across 293 LLM-to-KG documents with 286 passing regression tests.</p><div class=\"ds-card-metrics\"><div class=\"ds-metric-cell\"><span class=\"ds-metric-lbl\">Tests</span><span class=\"ds-metric-val\">286 / 286</span></div><div class=\"ds-metric-cell\"><span class=\"ds-metric-lbl\">SHACL</span><span class=\"ds-metric-val\">100%</span></div></div></article>",
+      "css": ".ds-card { border: 1px solid var(--color-hairline, #bdb2a0); border-radius: 0; background: #efeae0; padding: 20px; color: var(--color-ink-primary, #3e3328); transition: border-color 180ms ease; } .ds-card:hover { border-color: var(--color-walnut-clasp, #7a5a3e); } .ds-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--color-hairline-soft, #cfc6b8); } .ds-card-index { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border: 1px solid rgba(122, 90, 62, 0.5); background: rgba(220, 201, 172, 0.6); font-family: var(--font-mono, monospace); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--color-walnut-deep, #4b392b); } .ds-card-cat { font-family: var(--font-mono, monospace); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-ink-muted, #635749); margin-right: auto; } .ds-badge-pass { padding: 2px 8px; border: 1px solid rgba(31, 110, 88, 0.45); border-radius: 2px; background: rgba(31, 110, 88, 0.1); font-family: var(--font-mono, monospace); font-size: 10px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--color-verdict-pass, #1f6e58); } .ds-card-title { margin: 14px 0 0; font-family: var(--font-display, Georgia, serif); font-size: 22px; font-weight: 400; line-height: 1.25; } .ds-card-copy { margin: 8px 0 0; font-family: var(--font-serif, Georgia, serif); font-size: 14px; line-height: 1.55; color: var(--color-ink-muted, #635749); } .ds-card-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 16px; } .ds-metric-cell { border: 1px solid var(--color-hairline-soft, #cfc6b8); background: var(--color-rag-paper, #f1ece2); padding: 8px 12px; } .ds-metric-lbl { display: block; font-family: var(--font-mono, monospace); font-size: 10px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--color-ink-muted, #635749); } .ds-metric-val { display: block; margin-top: 2px; font-family: var(--font-mono, monospace); font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--color-verdict-pass, #1f6e58); }"
+    },
+    {
+      "name": "Verification Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-verified",
+      "description": "Strict semantic badges separating verified production/lab evidence from pre-release simulations.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-chip-pass\"><svg class=\"ds-chip-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10\"/><path d=\"m9 12 2 2 4-4\"/></svg><span>Verified Production</span></span><span class=\"ds-chip-sim\"><svg class=\"ds-chip-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"/></svg><span>Pre-Release Simulation</span></span></div>",
+      "css": ".ds-badges { display: inline-flex; flex-wrap: wrap; gap: 8px; } .ds-chip-pass, .ds-chip-sim { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: 2px; font-family: var(--font-mono, monospace); font-size: 10px; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; } .ds-chip-pass { border: 1px solid rgba(31, 110, 88, 0.45); background: rgba(31, 110, 88, 0.1); color: var(--color-verdict-pass, #1f6e58); } .ds-chip-sim { border: 1px solid rgba(154, 91, 19, 0.6); background: rgba(154, 91, 19, 0.12); color: var(--color-verdict-sim, #9a5b13); } .ds-chip-icon { width: 12px; height: 12px; }"
+    },
+    {
+      "name": "Command Palette Search Input",
+      "kind": "input",
+      "refersTo": "input-palette",
+      "description": "Monospace combobox header inside the Cmd/Ctrl + K Quick Folio Navigator modal.",
+      "html": "<div class=\"ds-palette-bar\"><svg class=\"ds-palette-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input type=\"text\" class=\"ds-palette-input\" placeholder=\"Jump to case study, QA workbench, CV PDF, or email...\" aria-label=\"Search portfolio commands\" /><button type=\"button\" class=\"ds-palette-close\" aria-label=\"Close\">×</button></div>",
+      "css": ".ds-palette-bar { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border: 1px solid var(--color-walnut-deep, #4b392b); background: var(--color-rag-linen, #e7e1d6); } .ds-palette-icon { width: 16px; height: 16px; color: var(--color-walnut-clasp, #7a5a3e); flex-shrink: 0; } .ds-palette-input { width: 100%; border: none; background: transparent; color: var(--color-ink-primary, #3e3328); font-family: var(--font-mono, monospace); font-size: 13px; } .ds-palette-input::placeholder { color: var(--color-ink-muted, #635749); } .ds-palette-input:focus { outline: none; } .ds-palette-bar:focus-within { outline: 2px solid var(--color-walnut-clasp, #7a5a3e); outline-offset: 2px; } .ds-palette-close { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 1px solid var(--color-hairline, #bdb2a0); border-radius: 2px; background: var(--color-rag-paper, #f1ece2); color: var(--color-walnut-deep, #4b392b); cursor: pointer; transition: background-color 150ms ease; } .ds-palette-close:hover { background: #dcc9ac; }"
+    },
+    {
+      "name": "Spine Navigation Active Rail & Stitched Slip",
+      "kind": "custom",
+      "refersTo": "nav-rail-active",
+      "description": "Signature Coptic left-rail navigation double-bordered active link and stitched target-role slip card.",
+      "html": "<div class=\"ds-rail-stack\"><a href=\"#sepses\" class=\"ds-rail-active\"><span class=\"ds-rail-idx\">01</span><span>SEPSES</span></a><aside class=\"ds-slip-card\"><span class=\"ds-slip-stitches\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i><i></i></span><p class=\"ds-slip-text\">TARGET: BCA DIGITAL ·<br/>AVAILABLE JAN 2027,<br/>JAKARTA HYBRID</p></aside></div>",
+      "css": ".ds-rail-stack { display: flex; flex-direction: column; gap: 16px; max-width: 196px; } .ds-rail-active { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; background: rgba(235, 229, 216, 0.85); border: 1px solid #bab0a2; box-shadow: inset 0 0 0 3px #ece6da, inset 0 0 0 4px #cbc1b3; color: var(--color-ink-primary, #3e3328); text-decoration: none; font-family: var(--font-serif, Georgia, serif); font-size: 14px; font-weight: 500; transition: background-color 150ms ease; } .ds-rail-active:hover { background: #e4ddd0; } .ds-rail-active:focus-visible { outline: 2px solid var(--color-walnut-clasp, #7a5a3e); outline-offset: 2px; } .ds-rail-idx { font-family: var(--font-mono, monospace); font-size: 12px; color: #84786a; font-variant-numeric: tabular-nums; } .ds-slip-card { position: relative; padding: 12px 12px 12px 22px; background: #f0e9dc; border: 1px solid #cbc1b2; box-shadow: 0 3px 8px rgba(62, 51, 40, 0.14), 0 1px 2px rgba(62, 51, 40, 0.08); } .ds-slip-stitches { position: absolute; left: -3px; top: 14%; bottom: 14%; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none; } .ds-slip-stitches i { display: block; width: 10px; height: 2px; border-radius: 9999px; background: rgba(106, 94, 80, 0.75); } .ds-slip-text { margin: 0; font-family: var(--font-mono, monospace); font-size: 10px; font-weight: 500; line-height: 1.6; letter-spacing: 0.02em; text-transform: uppercase; color: #736a5c; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Flat-Open Coptic Proof Ledger",
+    "overview": "Coptic Exposed Binding refuses opaque glossy shells and dark-neon developer templates in favor of structural honesty: every stitch, oak spine board, hairline register rule, and verification ledger lies flat open in daylight. Unbleached archival rag paper carries crisp espresso editorial ink, while warm exposed oak and burnished walnut hardware organize navigation, actions, and identity plates without obscuring the underlying engineering proof.\n\nDensity is calibrated for rapid executive scanning followed by deep technical inspection. Above the fold on desktop, a proportional 16:9 folio canvas locks navigation, candidate portrait, primary CTAs, and four verified QA proof metrics into a single unclipped spread; below the fold and across `/projects/[slug]` dossiers, flat paper sheets divided by blind-tooled hairlines hold interactive QA workbenches, benchmark tables, and RBAC matrices. Motion follows the physical resistance of sewn linen signatures opening flat—damped tactile springs and exponential ease-out curves via Animate UI (`motion/react`), collapsing instantaneously under `prefers-reduced-motion`.",
+    "keyCharacteristics": [
+      "Daylight archival rag paper canvas tiled seamlessly from a real photographic grain plate, paired with deep espresso ink for WCAG 2.2 AA legibility.",
+      "Exposed oak board spines and stitched walnut hardware acting as structural landmarks rather than decorative gradients.",
+      "Blind-tooled single and double hairlines separating proof strips, skill columns, and ledger tables instead of floating drop-shadow cards.",
+      "Strictly scoped verification accents: archival forest green reserved for verified production or local lab PASS states, and burnished ochre amber reserved for pre-release simulations, HTTP failure probes, and revoked sessions.",
+      "Self-hosted editorial typography pairing antique display serifs (`IM Fell French Canon`), scholarly body serifs (`Source Serif 4`), and tabular monospace telemetry (`JetBrains Mono`) with zero external font host calls.",
+      "Damped tactile spring motion (`stiffness: 420–460`, `damping: 32–36`) governed globally by `<MotionConfig reducedMotion=\"user\">`."
+    ],
+    "rules": [
+      {
+        "name": "The Honest Verdict Rule",
+        "body": "Archival Verdict Pass (`#1f6e58`) and Simulation Ochre (`#9a5b13`) are never decorative. Pass green marks only verified production or local lab evidence; Simulation ochre marks only pre-release simulations, alert triggers, or revoked security states so a hiring manager can distinguish proven vs. simulated metrics at a glance.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper-First Daylight Rule",
+        "body": "At least 80% of every viewport remains unbleached rag paper and warm linen neutrals (`#f1ece2`, `#efeae0`, `#e7e1d6`). Deep walnut (`#4b392b`) and espresso ink (`#3e3328`) occupy structural controls, typography, and contact hardware only—never full-bleed dark sections.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Telemetry Rule",
+        "body": "Every numerical proof—test counts (`286 / 286`), throughput (`14,845 req/s`), latencies (`p95 1.87 ms`), RTO (`0.770s`), and DRE percentages (`95.45%`)—must carry `font-variant-numeric: tabular-nums` so interactive tab switches and metric updates never jitter horizontally.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero External Font Host Rule",
+        "body": "All three typefaces load exclusively from local `/fonts/*.woff2` declarations with `font-display: swap` so the static export remains self-contained, fast, and immune to third-party CDN latency or tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Folio cards, workbench panels, metric cells, and skill columns sit completely flat at rest (`box-shadow: none`) separated strictly by `1px` hairlines (`#bdb2a0`, `#cfc6b8`). Depth shadows appear only on physical binding hardware (spines, slips, walnut plates) and modal overlays.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep rag paper and warm linen neutrals (`#f1ece2`, `#efeae0`, `#e7e1d6`) as the dominant ground on every screen, reserving deep walnut (`#4b392b`) for tactile hardware, CTAs, and active tab latches.",
+      "Do separate folio sections, proof strips, skill columns, and ledger tables with `1px` blind-tooled hairlines (`#bdb2a0`, `#cfc6b8`) and sharp `0px` container corners.",
+      "Do reserve Archival Verdict Pass (`#1f6e58`) strictly for verified production/local-lab PASS evidence and Simulation Ochre (`#9a5b13`) strictly for pre-release simulations, alert probes, or revoked security states.",
+      "Do apply `tabular-nums` (`font-variant-numeric: tabular-nums`) to every numerical benchmark, test count, latency, RTO figure, and index badge.",
+      "Do use the shared `motion-tokens.ts` primitives (`TACTILE_SPRING`, `LATCH_SPRING`, `COPTIC_EASE`, `REDUCED_TRANSITION`) and honor `useReducedMotion()` on every interactive transition.",
+      "Do keep all typography self-hosted under `/fonts/*.woff2` and preserve provenance paths when adding or updating raster plates in `public/plates/`."
+    ],
+    "donts": [
+      "Don't introduce dark-neon SaaS cards, glassmorphic gradients, glow effects, or rounded-xl floating card shadows (`>= 8px` radius) that break the flat-bound archival rag paper world.",
+      "Don't use Archival Verdict Pass (`#1f6e58`) on simulated metrics (such as `PanenMas` pre-release SQA numbers) or hide private repository constraints.",
+      "Don't trap content behind `opacity: 0` scroll-reveal gates; always keep folio content readable without waiting for scroll intersection.",
+      "Don't load Google Fonts or external icon/font CDNs at runtime, or replace the editorial serif + monospace pairing with generic sans-serif UI stacks.",
+      "Don't omit keyboard focus outlines (`2px solid #7a5a3e`, `2px` offset) or `prefers-reduced-motion` fallbacks on custom buttons, tabs, or dialogs."
+    ]
+  }
+}

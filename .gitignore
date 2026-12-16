@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build & static export
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test & Playwright outputs
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS clutter
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local scratch & raw source files
+ignore/
+CVAbdulHamidBCADigitalITQA.pdf
+WhatsApp Image*.jpeg
+WhatsApp Image*.jpg
+
+# Impeccable runtime & scratch artifacts (keep PRODUCT.md, DESIGN.md, config.json, design.json, surfaces/)
+.impeccable/build/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/reference/
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/live/
+
+# Duplicate local gate-only plate copies (production plates live in public/plates/)
+assets/
