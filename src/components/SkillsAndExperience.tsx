@@ -201,7 +201,7 @@ export function SkillsAndExperience({
                             href={`/projects/${item.relatedProjectSlug}`}
                             className="inline-flex items-center gap-1 font-mono text-xs uppercase tracking-[0.06em] text-[#4E3B2B] underline-offset-4 hover:text-[#1F6E58] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7A5A3E]"
                           >
-                            <span>Inspect Related Case Study Dossier</span>
+                            <span>Inspect Related Case Study</span>
                             <ArrowUpRight
                               className="h-3.5 w-3.5"
                               aria-hidden="true"

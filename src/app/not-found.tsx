@@ -18,7 +18,7 @@ export default function NotFound() {
         className="mt-6 inline-flex items-center gap-2 rounded-[2px] border border-[#7A5A3E] bg-[#4E3B2B] px-4 py-2 font-mono text-xs uppercase tracking-[0.08em] text-[#F1ECE2] transition-colors hover:bg-[#3E3328]"
       >
         <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-        <span>Return to QA Dossier</span>
+        <span>Return to Portfolio</span>
       </Link>
     </main>
   );

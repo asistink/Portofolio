@@ -31,7 +31,7 @@ describe("ProjectShowcase", () => {
 
     // Case study links point to /projects/[slug]
     const sepsesLink = screen.getByRole("link", {
-      name: /inspect dossier.*sepses/i,
+      name: /inspect case study.*sepses/i,
     });
     expect(sepsesLink).toHaveAttribute(
       "href",

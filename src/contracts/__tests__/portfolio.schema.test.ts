@@ -21,7 +21,8 @@ import {
 describe("Portfolio data contracts and verified dataset", () => {
   it("validates the live portfolio dataset against PortfolioDatasetSchema", () => {
     const parsed = validatePortfolioDataset(portfolioData);
-    expect(parsed.profile.fullName).toBe("Abdul Hamid Awaludin Ardiansyah");
+    expect(parsed.profile.fullName).toBe("Ardi");
+    expect(JSON.stringify(parsed.profile)).not.toContain("BCA Digital");
     expect(parsed.profile.email).toBe("hamidardiansyah14@gmail.com");
     expect(parsed.profile.cvPdfPath).toBe("/cv/Abdul_Hamid_IT_QA_CV.pdf");
     expect(parsed.profile.portraitPath).toBe("/plates/portrait-cutout.png");

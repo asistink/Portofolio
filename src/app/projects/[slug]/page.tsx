@@ -43,7 +43,7 @@ export async function generateMetadata({
     };
   }
   return {
-    title: `${project.indexLabel} · ${project.title} — ${profile.shortName} QA Dossier`,
+    title: `${project.indexLabel} · ${project.title} — ${profile.shortName} Portfolio`,
     description: project.subtitle,
   };
 }
@@ -84,7 +84,7 @@ export default async function ProjectCaseStudyPage({
 
   return (
     <>
-      {/* Top Coptic Dossier Navigation Bar */}
+      {/* Top Coptic Portfolio Navigation Bar */}
       <header className="border-b border-[#BDB2A0] bg-[#EAE4D7]/95">
         <div
           aria-hidden="true"
@@ -103,7 +103,7 @@ export default async function ProjectCaseStudyPage({
               className="inline-flex items-center gap-2 rounded-[2px] border border-[#BDB2A0] bg-[#F1ECE2] px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-[#3E3328] transition-colors hover:border-[#7A5A3E] hover:bg-[#E7E1D6]"
             >
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Return to QA Dossier</span>
+              <span>Return to Portfolio</span>
             </Link>
             <div className="hidden items-center gap-2 sm:flex">
               <img
@@ -357,7 +357,7 @@ export default async function ProjectCaseStudyPage({
           >
             <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.1em] text-[#7A5A3E]">
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Previous Dossier · {prevProject.indexLabel}</span>
+              <span>Previous Case Study · {prevProject.indexLabel}</span>
             </span>
             <span className="mt-2 [font-family:var(--font-display)] text-lg text-[#3E3328] group-hover:text-[#7A5A3E]">
               {prevProject.title}
@@ -369,7 +369,7 @@ export default async function ProjectCaseStudyPage({
             className="group flex flex-col items-end justify-between border border-[#BDB2A0] bg-[#EFEAE0] p-4 text-right transition-colors hover:border-[#7A5A3E] hover:bg-[#E7E1D6]"
           >
             <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.1em] text-[#7A5A3E]">
-              <span>Next Dossier · {nextProject.indexLabel}</span>
+              <span>Next Case Study · {nextProject.indexLabel}</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </span>
             <span className="mt-2 [font-family:var(--font-display)] text-lg text-[#3E3328] group-hover:text-[#7A5A3E]">

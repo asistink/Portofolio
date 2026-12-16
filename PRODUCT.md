@@ -12,12 +12,12 @@ Next.js 16 (App Router, Static Export `output: 'export'`), TypeScript, Tailwind 
 
 ## Users
 
-- **Primary:** IT Quality Assurance Leads, Engineering Hiring Managers, and Tech Recruiters (specifically targeting PT Bank Digital BCA / BCA Digital and Indonesia/regional tech companies) evaluating an internship candidate within 15–45 seconds on desktop or mobile.
+- **Primary:** Engineering Hiring Managers, Software Engineering & Quality Assurance Leads, and Tech Recruiters evaluating an internship candidate within 15–45 seconds on desktop or mobile.
 - **Secondary:** Technical interviewers and peer engineers inspecting architecture decisions, automated testing discipline, stress-test benchmarks, and code/contract evidence on dedicated case study pages.
 
 ## Product Purpose
 
-An English-language personal branding landing page and technical case study portfolio for **Abdul Hamid Awaludin Ardiansyah** (`github.com/asistink`), a 5th-semester Computer Science undergraduate at Universitas Gadjah Mada (Class of 2028), designed to earn interviews for IT Quality Assurance Internship roles starting January 2027 (Jakarta, Hybrid). Success means a reviewer immediately grasps his QA & systems engineering rigor, verifies concrete project evidence, and accesses his CV PDF, GitHub, LinkedIn, or email without friction.
+An English-language personal branding landing page and technical case study portfolio for **Ardi** (`github.com/asistink`), a 5th-semester Computer Science undergraduate at Universitas Gadjah Mada (CS '24), designed to earn interviews for Software Engineering & Quality Assurance Internship roles starting January 2027 (Jakarta / Hybrid). Success means a reviewer immediately grasps his QA & systems engineering rigor, verifies concrete project evidence, and accesses his CV PDF, GitHub, LinkedIn, or email without friction.
 
 ## Positioning
 
@@ -44,13 +44,13 @@ A QA-first engineering portfolio that proves reliability discipline through veri
 
 ## Brand Commitments
 
-- Authoritative, professional, engineering-grade presence suited for digital banking IT QA ("kesan profesional yang ada, bukan sekadar menarik untuk dilihat").
+- Authoritative, professional, engineering-grade presence suited for high-reliability software engineering and QA teams ("kesan profesional yang ada, bukan sekadar menarik untuk dilihat").
 - No fabricated metrics, no placeholder "Coming Soon" pages, and honest visibility labeling (e.g., clearly marking SEPSES repo as private and PanenMas SQA metrics as pre-release simulation audit).
 
 ## Evidence on Hand
 
-- **CV PDF:** `CVAbdulHamidBCADigitalITQA.pdf` (to be served statically from `public/cv/Abdul_Hamid_IT_QA_CV.pdf`).
-- **Candidate Portrait:** `WhatsApp Image 2026-12-16 at 11.27.34.jpeg` (real photo provided by candidate; to be cleanly cropped for dossier headshot at `public/images/abdul-hamid-portrait.jpg`).
+- **CV PDF:** Served statically from `public/cv/Abdul_Hamid_IT_QA_CV.pdf`.
+- **Candidate Portrait:** Real cutout portrait served statically from `public/plates/portrait-cutout.png`.
 - **SEPSES Dashboard / Converter (`https://www.sepses.org`, local `KGSC-Rewrite`):** Modular RDF/SHACL validation suite (`BaseValidator`, `shacl_engine.py`, DTO/Factory/Strategy/Facade patterns) across 7 sources (97.7M+ triples), LLM-to-KG pipeline achieving 100% validation conformance across 293 documents with 286 passing tests across 20 test modules, 4-stage pipeline health checks, daily checkpointing, differential sync, and SMTP TLS failure alerting on HTTP 401/403/404/429 for `/api/growth`.
 - **MultiTenantLabSandbox (local `PPKD/evidence/` verified logs):**
   - `k6` Normal Load (20 VUs, 500 reqs): `14,845.47 req/s`, `p(95)=1.87 ms`, `0.00%` error, `1000/1000` checks passed.

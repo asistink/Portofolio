@@ -117,7 +117,7 @@ export function CopticHero() {
 
   return (
     <section
-      aria-label="Abdul Hamid IT QA Dossier Hero"
+      aria-label="Ardi Engineering Portfolio Hero"
       className="relative w-full border-b border-[#BDB2A0] bg-[#EEE8DF] lg:border-b-0"
     >
       {/* Unified responsive container: stacked flow on <1024px, proportional 1344/756 frame on >=1024px */}
@@ -266,7 +266,7 @@ export function CopticHero() {
                 >
                   <img
                     src="/plates/brand-mark.png"
-                    alt="Abdul Hamid QA Dossier emblem"
+                    alt="Ardi Engineering Portfolio emblem"
                     className="h-full w-full object-contain"
                   />
                 </figure>
@@ -275,12 +275,12 @@ export function CopticHero() {
                   data-region="brand-wordmark"
                   className="coptic-hero-region font-mono text-[11px] font-medium uppercase tracking-[0.09em] text-[#453B2E] lg:absolute lg:z-20 lg:flex lg:items-center lg:justify-center lg:whitespace-nowrap lg:text-[0.88cqw] lg:tracking-[0.06em]"
                 >
-                  AH · QA DOSSIER
+                  ARDI · PORTFOLIO
                 </div>
               </div>
 
               <span className="rounded-[2px] border border-[#BDB2A0] bg-[#F1ECE2] px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-[#635749] lg:hidden">
-                BCA Digital · Jan 2027
+                Open for Internship · Jan 2027
               </span>
             </div>
 
@@ -352,11 +352,11 @@ export function CopticHero() {
             data-region="target-note-text"
             className="relative z-10 m-0 pl-[13%] pr-[6%] font-mono text-[0.73cqw] font-medium uppercase leading-[1.6] tracking-[0.02em] text-[#4B4236]"
           >
-            TARGET: BCA DIGITAL ·
+            OPEN FOR INTERNSHIP ·
             <br />
             AVAILABLE JAN 2027,
             <br />
-            JAKARTA HYBRID
+            JAKARTA / HYBRID
           </p>
         </aside>
 
@@ -373,7 +373,7 @@ export function CopticHero() {
             >
               <img
                 src="/plates/portrait-cutout.png"
-                alt="Abdul Hamid — IT Quality Assurance Intern Candidate"
+                alt="Ardi — Software Engineering & Quality Assurance Intern"
                 className="h-full w-full object-contain object-bottom lg:object-cover lg:object-top"
               />
             </figure>
@@ -393,7 +393,7 @@ export function CopticHero() {
                   data-region="contact-name"
                   className="m-0 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-[#D6C8B7] lg:absolute lg:inset-x-0 lg:top-[21.6%] lg:flex lg:h-[24.3%] lg:items-center lg:justify-center lg:text-[0.95cqw] lg:leading-none lg:tracking-[0.07em]"
                 >
-                  ABDUL HAMID · UGM CS &apos;28
+                  ARDI · UGM CS &apos;24
                 </p>
                 <div
                   data-region="contact-links"
@@ -493,9 +493,9 @@ export function CopticHero() {
               data-region="hero-summary"
               className="coptic-hero-region m-0 text-[14px] leading-[1.45] text-[#3E3328] lg:absolute lg:z-20 lg:text-[1.16cqw] lg:leading-[1.52] lg:tracking-[-0.005em]"
             >
-              Abdul Hamid — UGM Computer Science undergraduate validating
-              semantic knowledge graphs, Grafana k6 load thresholds, RBAC
-              security, and IEEE 829/730 test suites.
+              Ardi — UGM Computer Science undergraduate validating semantic
+              knowledge graphs, Grafana k6 load thresholds, RBAC security, and
+              IEEE 829/730 test suites.
             </p>
 
             <div className="flex flex-col gap-2.5 pt-0.5 sm:flex-row lg:contents">

@@ -4,13 +4,13 @@ import { profile } from "@/data/portfolio";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${profile.shortName} — IT Quality Assurance & Systems Verification Portfolio`,
+  title: `${profile.shortName} — Software Engineering & Quality Assurance Portfolio`,
   description: profile.tagline,
   keywords: [
-    "Abdul Hamid",
+    "Ardi",
+    "Software Engineering",
     "IT Quality Assurance",
     "QA Intern",
-    "BCA Digital",
     "UGM Computer Science",
     "SEPSES",
     "PySHACL",
@@ -20,6 +20,13 @@ export const metadata: Metadata = {
     "IEEE 730",
   ],
   authors: [{ name: profile.fullName }],
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png", sizes: "200x192" },
+    ],
+    apple: [{ url: "/icon.png", type: "image/png", sizes: "200x192" }],
+  },
   openGraph: {
     title: `${profile.shortName} — Quality Bound in Proof`,
     description: profile.tagline,

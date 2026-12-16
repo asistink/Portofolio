@@ -24,18 +24,18 @@ export function FooterLedger() {
     >
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 border-b border-[#CFC6B8] pb-10 lg:grid-cols-12">
-          {/* Candidate Contact & Target Role */}
+          {/* Candidate Contact & Availability */}
           <div className="space-y-4 lg:col-span-6">
             <h2 className="[font-family:var(--font-display)] text-2xl font-normal tracking-tight text-[#3E3328] sm:text-3xl">
               {profile.fullName}
             </h2>
             <p className="max-w-xl text-sm leading-relaxed text-[#52463A]">
-              {profile.roleTitle} targeting{" "}
+              {profile.roleTitle} —{" "}
               <strong className="font-semibold text-[#3E3328]">
                 {profile.targetCompany}
               </strong>{" "}
               ({profile.availability} · {profile.location}). Every metric in
-              this dossier is traceable to repository tests, local container
+              this portfolio is traceable to repository tests, local container
               logs, or explicitly disclosed pre-release simulation audits.
             </p>
 
@@ -69,7 +69,7 @@ export function FooterLedger() {
             </div>
           </div>
 
-          {/* Dossier Quick Index */}
+          {/* Case Study Quick Index */}
           <div className="space-y-3 lg:col-span-3">
             <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#7A5A3E]">
               Case Study Index

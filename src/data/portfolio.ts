@@ -12,16 +12,16 @@ import {
 
 const rawPortfolioData: PortfolioDataset = {
   profile: {
-    fullName: "Abdul Hamid Awaludin Ardiansyah",
-    shortName: "Abdul Hamid",
-    roleTitle: "IT Quality Assurance Intern Candidate",
+    fullName: "Ardi",
+    shortName: "Ardi",
+    roleTitle: "Software Engineering & Quality Assurance Intern",
     headline: "QUALITY BOUND IN PROOF",
     tagline:
-      "5th-semester Computer Science undergraduate at Universitas Gadjah Mada building verifiable automated test suites, semantic data validation pipelines, k6 load/RTO benchmarks, and RBAC security controls for digital banking reliability.",
+      "5th-semester Computer Science (CS '24) undergraduate at Universitas Gadjah Mada building verifiable automated test suites, semantic data validation pipelines, k6 load/RTO benchmarks, and RBAC security controls for high-reliability systems.",
     university: "Universitas Gadjah Mada (UGM)",
-    degree: "B.Tech / Undergraduate in Computer Science (Class of 2028)",
+    degree: "B.Tech / Undergraduate in Computer Science (CS '24)",
     semester: "5th Semester",
-    targetCompany: "PT Bank Digital BCA (BCA Digital)",
+    targetCompany: "Open for Internship · QA & Software Engineering",
     availability: "Available Jan 2027",
     location: "Jakarta, Hybrid",
     email: "hamidardiansyah14@gmail.com",
@@ -794,7 +794,7 @@ paths:
   education: {
     institution: "Universitas Gadjah Mada (UGM)",
     degree: "B.Tech / Undergraduate in Computer Science (Ilmu Komputer)",
-    period: "2024 – 2028 (Expected)",
+    period: "2024 – Present (CS '24)",
     status: "5th Semester · Available for Internship Jan 2027",
     location: "Yogyakarta, Indonesia",
     focusAreas: [

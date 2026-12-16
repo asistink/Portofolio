@@ -86,7 +86,7 @@ export function ProjectShowcase({
             id={`${id}-heading`}
             className="[font-family:var(--font-display,'IM_Fell_French_Canon',Georgia,serif)] text-2xl tracking-tight text-[#3E3328] sm:text-3xl"
           >
-            Engineering &amp; QA Dossiers
+            Engineering Case Studies
           </h2>
           <p className="mt-1.5 max-w-2xl [font-family:var(--font-serif,'Source_Serif_4',Georgia,serif)] text-sm leading-relaxed text-[#635749]">
             Every case study pairs architecture decisions with verifiable test
@@ -263,9 +263,9 @@ export function ProjectShowcase({
                     href={`/projects/${project.slug}`}
                     variant={isLeadCard ? "walnut" : "paper"}
                     size="sm"
-                    aria-label={`Inspect dossier for ${project.title}`}
+                    aria-label={`Inspect case study for ${project.title}`}
                   >
-                    <span>Inspect Dossier</span>
+                    <span>Inspect Case Study</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </StitchedButton>
                 </div>

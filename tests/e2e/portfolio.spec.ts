@@ -73,7 +73,7 @@ async function assertNoHorizontalOverflow(page: Page, routeLabel: string) {
   ).toBeLessThanOrEqual(metrics.clientWidth);
 }
 
-test.describe("Abdul Hamid IT QA Portfolio E2E", () => {
+test.describe("Ardi Engineering & QA Portfolio E2E", () => {
   test("landing page renders cleanly, serves CV PDF 200, loads portrait cutout, and excludes NawaCakra", async ({
     page,
     request,
@@ -86,9 +86,10 @@ test.describe("Abdul Hamid IT QA Portfolio E2E", () => {
     await expect(page.getByRole("main")).toBeVisible();
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
 
-    // Ensure excluded project never appears on the landing page
+    // Ensure excluded project and removed target branding never appear on the landing page
     const bodyText = await page.evaluate(() => document.body.innerText);
     expect(bodyText.toLowerCase()).not.toContain("nawacakra");
+    expect(bodyText.toLowerCase()).not.toContain("bca digital");
 
     // Verify CV PDF static asset returns HTTP 200 with PDF content type
     const cvResponse = await request.get(CV_PDF_PATH);
