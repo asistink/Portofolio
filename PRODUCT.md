@@ -17,7 +17,7 @@ Next.js 16 (App Router, Static Export `output: 'export'`), TypeScript, Tailwind 
 
 ## Product Purpose
 
-An English-language personal branding landing page and technical case study portfolio for **Ardi** (`github.com/asistink`), a 5th-semester Computer Science undergraduate at Universitas Gadjah Mada (CS '24), designed to earn interviews for Software Engineering & Quality Assurance Internship roles starting January 2027 (Jakarta / Hybrid). Success means a reviewer immediately grasps his QA & systems engineering rigor, verifies concrete project evidence, and accesses his CV PDF, GitHub, LinkedIn, or email without friction.
+An English-language personal branding landing page and technical case study portfolio for **Ardi** (`github.com/asistink`), a 5th-semester Computer Science undergraduate at Universitas Gadjah Mada (CS '24), designed to earn interviews for Software Engineering & Quality Assurance Internship roles starting January 2027 (Jakarta / Hybrid). Success means a reviewer immediately grasps his QA & systems engineering rigor, verifies concrete project evidence, and reaches out directly via email (`Contact Me`, with full CV provided upon request), GitHub, or LinkedIn without friction.
 
 ## Positioning
 
@@ -25,7 +25,7 @@ A QA-first engineering portfolio that proves reliability discipline through veri
 
 ## Operating Context
 
-- Recruiters scan the landing page quickly on laptop or phone, open 1–2 flagship case studies (`/projects/[slug]`), verify GitHub/live URLs, and download the ATS-friendly CV PDF directly from the site.
+- Recruiters scan the landing page quickly on laptop or phone, open 1–2 flagship case studies (`/projects/[slug]`), verify GitHub/live URLs, and contact Ardi directly via the `Contact Me` email CTA (full CV is provided directly upon email request).
 - Must remain fast, zero-backend (static export), and deploy cleanly on Vercel.
 - Repository itself runs automated unit/component tests (Vitest + RTL) and E2E tests (Playwright) as living proof of QA standards.
 
@@ -39,7 +39,7 @@ A QA-first engineering portfolio that proves reliability discipline through veri
   3. **PanenMas** (`https://github.com/asistink/PanenMas` — README to be added by owner).
   4. **SIAKAD** (`https://github.com/asistink/SIAKAD`).
   5. **dysec-backend & IndeksKos** (`https://github.com/asistink/dysec-backend`, `https://github.com/asistink/Indekskos`).
-- **No custom backend or contact form:** Direct frictionless contact via CV PDF download, one-click copy email (`hamidardiansyah14@gmail.com`), GitHub, and LinkedIn.
+- **No custom backend or contact form (Privacy-Safe Contact):** Direct frictionless contact via `Contact Me` (`mailto:hamidardiansyah14@gmail.com`), one-click copy email (`hamidardiansyah14@gmail.com`), GitHub, and LinkedIn. CV PDF is intentionally NOT hosted publicly for privacy and is provided directly via email upon request.
 - **Motion & UI Layer:** Comprehensive reactive and animated UI components powered by Animate UI (`animate-ui.com` / `motion/react`) governed by Impeccable motion discipline (`prefers-reduced-motion` compliant, purposeful rather than decorative).
 
 ## Brand Commitments
@@ -49,7 +49,7 @@ A QA-first engineering portfolio that proves reliability discipline through veri
 
 ## Evidence on Hand
 
-- **CV PDF:** Served statically from `public/cv/Abdul_Hamid_IT_QA_CV.pdf`.
+- **CV Privacy Policy:** CV PDF is intentionally NOT hosted publicly for privacy and is provided directly via email (`Contact Me` -> `mailto:hamidardiansyah14@gmail.com`).
 - **Candidate Portrait:** Real cutout portrait served statically from `public/plates/portrait-cutout.png`.
 - **SEPSES Dashboard / Converter (`https://www.sepses.org`, local `KGSC-Rewrite`):** Modular RDF/SHACL validation suite (`BaseValidator`, `shacl_engine.py`, DTO/Factory/Strategy/Facade patterns) across 7 sources (97.7M+ triples), LLM-to-KG pipeline achieving 100% validation conformance across 293 documents with 286 passing tests across 20 test modules, 4-stage pipeline health checks, daily checkpointing, differential sync, and SMTP TLS failure alerting on HTTP 401/403/404/429 for `/api/growth`.
 - **MultiTenantLabSandbox (local `PPKD/evidence/` verified logs):**
@@ -66,7 +66,7 @@ A QA-first engineering portfolio that proves reliability discipline through veri
 ## Product Principles
 
 1. **Proof Over Claims:** Every competency asserted in the hero or skills section maps directly to verifiable test suites, logs, contracts, or architectural artifacts.
-2. **30-Second Executive Scan, Deep Technical Drill-Down:** Landing page answers "who, what role, why credible, how to contact/view CV" immediately; `/projects/[slug]` provides deep QA & architectural evidence.
+2. **30-Second Executive Scan, Deep Technical Drill-Down:** Landing page answers "who, what role, why credible, how to contact / request CV" immediately; `/projects/[slug]` provides deep QA & architectural evidence.
 3. **Engineering Authority Over Decoration:** Motion and interactive components explain real QA mechanisms (pipelines, load thresholds, RBAC boundaries, SQA metrics) rather than acting as visual gimmicks.
 4. **Honest Scope & Labeling:** Private repos and simulated SQA benchmarks are explicitly labeled so technical interviewers trust every number on screen.
 

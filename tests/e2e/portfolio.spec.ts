@@ -8,7 +8,8 @@ const LOCKED_PROJECT_SLUGS = [
   "dysec-indekskos",
 ] as const;
 
-const CV_PDF_PATH = "/cv/Abdul_Hamid_IT_QA_CV.pdf";
+const REMOVED_CV_PDF_PATH = "/cv/Abdul_Hamid_IT_QA_CV.pdf";
+const CONTACT_EMAIL = "hamidardiansyah14@gmail.com";
 const PORTRAIT_PATH_FRAGMENT = "/plates/portrait-cutout.png";
 
 interface ErrorMonitor {
@@ -74,7 +75,7 @@ async function assertNoHorizontalOverflow(page: Page, routeLabel: string) {
 }
 
 test.describe("Ardi Engineering & QA Portfolio E2E", () => {
-  test("landing page renders cleanly, serves CV PDF 200, loads portrait cutout, and excludes NawaCakra", async ({
+  test("landing page renders cleanly, exposes privacy-safe Contact Me mailto CTA, blocks public CV PDF, loads portrait cutout, and excludes NawaCakra", async ({
     page,
     request,
   }) => {
@@ -91,18 +92,32 @@ test.describe("Ardi Engineering & QA Portfolio E2E", () => {
     expect(bodyText.toLowerCase()).not.toContain("nawacakra");
     expect(bodyText.toLowerCase()).not.toContain("bca digital");
 
-    // Verify CV PDF static asset returns HTTP 200 with PDF content type
-    const cvResponse = await request.get(CV_PDF_PATH);
-    expect(cvResponse.status()).toBe(200);
-    expect(cvResponse.headers()["content-type"] ?? "").toContain(
-      "application/pdf"
-    );
-    const cvBuffer = await cvResponse.body();
-    expect(cvBuffer.byteLength).toBeGreaterThan(10_000);
+    // Verify public CV PDF is intentionally NOT hosted (HTTP 404)
+    const cvResponse = await request.get(REMOVED_CV_PDF_PATH);
+    expect(cvResponse.status()).toBe(404);
 
-    // Verify CV PDF download link is present on the page
-    const cvLink = page.locator(`a[href="${CV_PDF_PATH}"]`).first();
-    await expect(cvLink).toBeAttached();
+    // Verify primary Contact Me CTA links to mailto:hamidardiansyah14@gmail.com without download attribute
+    const contactCta = page
+      .getByRole("main")
+      .getByRole("link", { name: /contact me/i })
+      .first();
+    await expect(contactCta).toBeVisible();
+    const contactHref = await contactCta.getAttribute("href");
+    expect(contactHref).toMatch(
+      new RegExp(`^mailto:${CONTACT_EMAIL.replace(/\./g, "\\.")}`)
+    );
+    expect(await contactCta.getAttribute("download")).toBeNull();
+
+    // Verify zero .pdf links are publicly exposed on the landing page
+    const exposedPdfLinks = await page.evaluate(() =>
+      Array.from(document.querySelectorAll("a[href]"))
+        .map((anchor) => anchor.getAttribute("href") ?? "")
+        .filter((href) => /\.pdf(?:$|[?#])/i.test(href))
+    );
+    expect(
+      exposedPdfLinks,
+      `Public .pdf links must not be exposed: ${exposedPdfLinks.join(", ")}`
+    ).toEqual([]);
 
     // Verify cutout portrait image loads cleanly with naturalWidth > 0
     const portrait = page

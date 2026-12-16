@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { Command, Download, ExternalLink, ShieldCheck } from "lucide-react";
+import { Command, ExternalLink, Mail, ShieldCheck } from "lucide-react";
 import { profile, projects } from "@/data/portfolio";
 import { CopyButton, StitchedButton } from "@/components/animate-ui";
 
@@ -36,18 +36,18 @@ export function FooterLedger() {
               </strong>{" "}
               ({profile.availability} · {profile.location}). Every metric in
               this portfolio is traceable to repository tests, local container
-              logs, or explicitly disclosed pre-release simulation audits.
+              logs, or explicitly disclosed pre-release simulation audits. Full
+              CV is available upon email request.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <StitchedButton
-                href={profile.cvPdfPath}
-                download="Abdul_Hamid_IT_QA_CV.pdf"
+                href={profile.contactMailto}
                 variant="walnut"
                 size="md"
               >
-                <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Download CV PDF</span>
+                <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Contact Me</span>
               </StitchedButton>
 
               <CopyButton

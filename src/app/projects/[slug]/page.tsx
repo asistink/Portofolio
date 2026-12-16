@@ -8,10 +8,10 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
-  Download,
   ExternalLink,
   GitBranch,
   Lock,
+  Mail,
   ShieldCheck,
 } from "lucide-react";
 import {
@@ -120,13 +120,12 @@ export default async function ProjectCaseStudyPage({
 
           <div className="flex items-center gap-2.5">
             <StitchedButton
-              href={profile.cvPdfPath}
-              download="Abdul_Hamid_IT_QA_CV.pdf"
+              href={profile.contactMailto}
               variant="walnut"
               size="sm"
             >
-              <Download className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Download CV PDF</span>
+              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Contact Me</span>
             </StitchedButton>
           </div>
         </div>

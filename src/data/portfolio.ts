@@ -25,9 +25,10 @@ const rawPortfolioData: PortfolioDataset = {
     availability: "Available Jan 2027",
     location: "Jakarta, Hybrid",
     email: "hamidardiansyah14@gmail.com",
+    contactMailto:
+      "mailto:hamidardiansyah14@gmail.com?subject=Internship%20Opportunity%20%E2%80%94%20Ardi",
     githubUrl: "https://github.com/asistink",
     linkedinUrl: "https://www.linkedin.com/in/abdul-hamid-awaludin-ardiansyah",
-    cvPdfPath: "/cv/Abdul_Hamid_IT_QA_CV.pdf",
     portraitPath: "/plates/portrait-cutout.png",
     heroMetrics: [
       {

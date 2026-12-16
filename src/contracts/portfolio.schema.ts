@@ -88,9 +88,11 @@ export const ProfileSchema = z.object({
   availability: z.string().min(1),
   location: z.string().min(1),
   email: z.string().email(),
+  contactMailto: z
+    .string()
+    .regex(/^mailto:/, "Contact action must use a mailto: URI"),
   githubUrl: HttpsUrlSchema,
   linkedinUrl: HttpsUrlSchema,
-  cvPdfPath: PublicAssetPathSchema,
   portraitPath: PublicAssetPathSchema,
   heroMetrics: z.array(HeroMetricSchema).length(4),
 });

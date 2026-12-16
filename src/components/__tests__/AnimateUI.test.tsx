@@ -22,10 +22,9 @@ describe("Animate UI Coptic Primitives", () => {
         </StitchedButton>
         <StitchedButton
           variant="paper"
-          href="/cv/Abdul_Hamid_IT_QA_CV.pdf"
-          download
+          href="mailto:hamidardiansyah14@gmail.com"
         >
-          Download CV PDF
+          Contact Me
         </StitchedButton>
       </div>
     );
@@ -34,9 +33,9 @@ describe("Animate UI Coptic Primitives", () => {
     await user.click(btn);
     expect(onClick).toHaveBeenCalledTimes(1);
 
-    const link = screen.getByRole("link", { name: /download cv pdf/i });
-    expect(link).toHaveAttribute("href", "/cv/Abdul_Hamid_IT_QA_CV.pdf");
-    expect(link).toHaveAttribute("download");
+    const link = screen.getByRole("link", { name: /contact me/i });
+    expect(link).toHaveAttribute("href", "mailto:hamidardiansyah14@gmail.com");
+    expect(link).not.toHaveAttribute("download");
   });
 
   it("supports keyboard navigation and ARIA selection in HighlightTabs", async () => {

@@ -6,7 +6,7 @@ import type { NextConfig } from "next";
 // Locally (and when STATIC_EXPORT=true), emit `out/` for static hosting and
 // Playwright E2E (`src/lib/serve-out.mjs`).
 const isStaticExport =
-  process.env.STATIC_EXPORT === "true" || process.env.VERCEL !== "1";
+  process.env.STATIC_EXPORT === "true" || !process.env.VERCEL;
 
 const nextConfig: NextConfig = {
   ...(isStaticExport ? { output: "export" } : {}),

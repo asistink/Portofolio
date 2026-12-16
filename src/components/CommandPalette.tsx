@@ -6,10 +6,10 @@ import {
   ArrowRight,
   Command,
   Copy,
-  Download,
   ExternalLink,
   FileText,
   FolderKanban,
+  Mail,
   Search,
   X,
   Check,
@@ -40,7 +40,7 @@ interface PaletteCommand {
   keywords: string;
   href?: string;
   external?: boolean;
-  download?: boolean;
+  mailto?: boolean;
   actionType: "navigate" | "copy-email";
 }
 
@@ -131,13 +131,13 @@ export function CommandPalette({
 
     const actionCommands: PaletteCommand[] = [
       {
-        id: "action-download-cv",
+        id: "action-contact-me",
         group: "Direct Actions",
-        title: "Download CV PDF",
-        subtitle: "ATS-friendly Software Engineering & QA Intern CV (Ardi)",
-        keywords: "cv resume pdf download internship",
-        href: profileData.cvPdfPath,
-        download: true,
+        title: "Contact Me (Email)",
+        subtitle: "Email Ardi directly (CV available upon request)",
+        keywords: "contact email mailto hire internship cv",
+        href: profileData.contactMailto,
+        mailto: true,
         actionType: "navigate",
       },
       {
@@ -247,13 +247,8 @@ export function CommandPalette({
 
         if (cmd.external) {
           window.open(cmd.href, "_blank", "noopener,noreferrer");
-        } else if (cmd.download) {
-          const anchor = document.createElement("a");
-          anchor.href = cmd.href;
-          anchor.download = "Abdul_Hamid_IT_QA_CV.pdf";
-          document.body.appendChild(anchor);
-          anchor.click();
-          document.body.removeChild(anchor);
+        } else if (cmd.mailto || cmd.href.startsWith("mailto:")) {
+          window.location.href = cmd.href;
         } else {
           window.location.assign(cmd.href);
         }
@@ -409,7 +404,7 @@ export function CommandPalette({
                     setQuery(e.target.value);
                     setActiveIndex(0);
                   }}
-                  placeholder="Jump to case study, QA workbench, CV PDF, or email..."
+                  placeholder="Jump to case study, QA workbench, or contact email..."
                   className="w-full bg-transparent font-mono text-xs text-[#3E3328] placeholder:text-[#635749] focus:outline-none sm:text-sm"
                 />
                 <button
@@ -475,8 +470,8 @@ export function CommandPalette({
                                 ) : (
                                   <Copy className="h-4 w-4" aria-hidden="true" />
                                 )
-                              ) : cmd.download ? (
-                                <Download className="h-4 w-4" aria-hidden="true" />
+                              ) : cmd.mailto ? (
+                                <Mail className="h-4 w-4" aria-hidden="true" />
                               ) : cmd.external ? (
                                 <ExternalLink
                                   className="h-4 w-4"

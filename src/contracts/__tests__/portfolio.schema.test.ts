@@ -24,7 +24,11 @@ describe("Portfolio data contracts and verified dataset", () => {
     expect(parsed.profile.fullName).toBe("Ardi");
     expect(JSON.stringify(parsed.profile)).not.toContain("BCA Digital");
     expect(parsed.profile.email).toBe("hamidardiansyah14@gmail.com");
-    expect(parsed.profile.cvPdfPath).toBe("/cv/Abdul_Hamid_IT_QA_CV.pdf");
+    expect(parsed.profile.contactMailto).toMatch(
+      /^mailto:hamidardiansyah14@gmail\.com/
+    );
+    expect("cvPdfPath" in parsed.profile).toBe(false);
+    expect(JSON.stringify(parsed.profile).toLowerCase()).not.toContain(".pdf");
     expect(parsed.profile.portraitPath).toBe("/plates/portrait-cutout.png");
     expect(parsed.projects).toHaveLength(5);
   });
@@ -88,6 +92,10 @@ describe("Portfolio data contracts and verified dataset", () => {
     const badProfileDataset = structuredClone(portfolioData);
     badProfileDataset.profile.githubUrl = "not-a-url";
     expect(PortfolioDatasetSchema.safeParse(badProfileDataset).success).toBe(false);
+
+    const badContactDataset = structuredClone(portfolioData);
+    badContactDataset.profile.contactMailto = "https://example.com/cv.pdf";
+    expect(PortfolioDatasetSchema.safeParse(badContactDataset).success).toBe(false);
   });
 
   it("requires at least one evidence artifact per project", () => {

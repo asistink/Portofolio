@@ -64,4 +64,31 @@ describe("CommandPalette", () => {
 
     expect(writeText).toHaveBeenCalledWith("hamidardiansyah14@gmail.com");
   });
+
+  it("offers privacy-safe Contact Me (Email) mailto action instead of public CV PDF download", async () => {
+    const user = userEvent.setup();
+    const onNavigate = vi.fn();
+
+    render(<CommandPalette onNavigate={onNavigate} />);
+
+    await user.keyboard("{Control>}k{/Control}");
+    const searchInput = screen.getByRole("combobox");
+    await user.type(searchInput, "cv");
+
+    expect(
+      screen.queryByRole("option", { name: /download cv/i })
+    ).not.toBeInTheDocument();
+
+    const contactOption = screen.getByRole("option", {
+      name: /contact me \(email\)/i,
+    });
+    expect(contactOption).toHaveTextContent(
+      /email ardi directly \(cv available upon request\)/i
+    );
+
+    await user.click(contactOption);
+    expect(onNavigate).toHaveBeenCalledWith(
+      "mailto:hamidardiansyah14@gmail.com?subject=Internship%20Opportunity%20%E2%80%94%20Ardi"
+    );
+  });
 });
